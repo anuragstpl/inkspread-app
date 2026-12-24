@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Inkspread</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+  <body>
+    <div id="app">
+      <!-- LIBRARY --------------------------------------------------------------- -->
+      <section id="screen-library" class="screen library" aria-label="Library">
+        <header class="lib-top">
+          <div class="brand">
+            <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect x="1.5" y="1.5" width="25" height="25" rx="5" fill="#17140f"/><rect x="5" y="5" width="8" height="18" rx="1.5" fill="#ffcf33"/><rect x="15" y="5" width="8" height="8" rx="1.5" fill="#2d4bff"/><rect x="15" y="15" width="8" height="8" rx="1.5" fill="#ff5a8a"/></svg>
+            <span>INKSPREAD</span>
+          </div>
+          <div class="top-actions">
+            <button id="btn-search" class="icon-btn" aria-label="Search" aria-pressed="false">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+            </button>
+            <button id="btn-import" class="import-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Import
+            </button>
+          </div>
+        </header>
+        <div id="search-row" class="search-row" hidden>
+          <input id="search" type="search" placeholder="Search your comics" aria-label="Search your comics" />
+        </div>
+        <div class="lib-scroll">
+          <div id="continue"></div>
+          <div id="chips" class="chips" role="tablist" aria-label="Show"></div>
+          <div id="grid" class="grid"></div>
+          <div id="empty" class="empty" hidden>
+            <div class="empty-art" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h2>Your shelf is empty</h2>
+            <p>Import comics and manga from your phone: CBZ, CBR, CB7, ZIP, RAR, 7Z and PDF. Password-locked archives work too.</p>
+            <button id="btn-import-2" class="import-btn big">Import comics</button>
+          </div>
+        </div>
+        <input id="file-input" type="file" multiple hidden />
+      </section>
+
+      <!-- READER ---------------------------------------------------------------- -->
+      <section id="screen-reader" class="screen reader" aria-label="Reader" hidden>
+        <header class="r-top">
+          <button id="r-back" class="icon-btn" aria-label="Back to library">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <div class="r-title">
+            <div id="r-name"></div>
+            <div id="r-page" class="r-sub"></div>
+          </div>
+          <button id="r-rtl" class="rtl-btn" aria-pressed="false" aria-label="Right-to-left reading (manga)">RTL</button>
+          <button id="r-more" class="icon-btn" aria-label="More options">
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="19" r="2" fill="currentColor"/></svg>
+          </button>
+        </header>
+        <div id="stage" class="stage">
+          <div id="zoomer" class="zoomer"></div>
+          <div id="webtoon" class="webtoon" hidden></div>
+          <div id="r-loading" class="r-loading" hidden><div class="spin"></div></div>
+        </div>
+        <div class="r-bottom">
+          <div class="modes" role="radiogroup" aria-label="Reading mode">
+            <button role="radio" data-mode="single" aria-checked="true">Single</button>
+            <button role="radio" data-mode="spread" aria-checked="false">Spread</button>
+            <button role="radio" data-mode="webtoon" aria-checked="false">Webtoon</button>
+          </div>
+          <div id="thumbs" class="thumbs"></div>
+          <div class="scrub">
+            <span id="scrub-a">1</span>
+            <input id="scrub" type="range" min="1" max="1" value="1" aria-label="Page" />
+            <span id="scrub-b">1</span>
+          </div>
+        </div>
+      </section>
+
+      <div id="scrim" class="scrim" hidden></div>
+      <div id="sheet" class="sheet" role="dialog" aria-modal="true" hidden></div>
+      <div id="toast" class="toast" role="status" hidden></div>
+      <div id="working" class="working" hidden><div class="spin"></div><span id="working-text">Importing…</span></div>
+    </div>
+  </body>
+</html>
