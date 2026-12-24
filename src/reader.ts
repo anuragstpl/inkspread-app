@@ -500,7 +500,7 @@ function wireGestures(): void {
       return;
     }
     const now = Date.now();
-    if (now - lastTap.t < 280 && Math.hypot(p.x - lastTap.x, p.y - lastTap.y) < 40) {
+    if (now - lastTap.t < 300 && Math.hypot(p.x - lastTap.x, p.y - lastTap.y) < 40) {
       window.clearTimeout(tapTimer);
       lastTap.t = 0;
       if (env.fit !== "width") {

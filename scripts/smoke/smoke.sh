@@ -34,7 +34,8 @@ js "(async()=>{$W document.getElementById('r-rtl').click(); document.querySelect
 shot 07-webtoon
 js "(async()=>{$W document.querySelector('[data-mode=single]').click(); await w(1500); history.back(); await w(2000); __ink.open('Tidewater 02'); await w(6000); return document.getElementById('r-page').innerText + ' canvas=' + document.querySelectorAll('#zoomer canvas').length})()"
 shot 08-pdf
-adb shell input tap 540 1100; sleep 1; adb shell input tap 540 1100; sleep 2
+# Double-tap to zoom (two taps 120 ms apart; adb's own taps are too slow for a double tap).
+js "(async()=>{$W const st=document.getElementById('stage'); const r=st.getBoundingClientRect(); const x=r.left+r.width/2, y=r.top+r.height*0.45; const tap=()=>{for(const t of ['pointerdown','pointerup']) st.dispatchEvent(new PointerEvent(t,{pointerId:7,clientX:x,clientY:y,bubbles:true,isPrimary:true}));}; tap(); await w(120); tap(); await w(700); return 'zoom ' + (document.getElementById('zoomer').style.transform || 'none')})()"
 shot 09-zoomed
 js "(async()=>{$W history.back(); await w(2500); return JSON.stringify(__ink.view().library.books.map(b=>[b.title,b.pages,b.page,b.finished]))})()"
 shot 10-shelf-after
