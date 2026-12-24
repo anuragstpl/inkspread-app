@@ -1,0 +1,45 @@
+TITLE
+Inkspread: CBZ Comic Reader
+
+SHORT DESCRIPTION
+Comic & manga reader for CBZ, CBR, CB7 & PDF: spreads, webtoon scroll, RTL manga
+
+FULL DESCRIPTION
+Inkspread is a comic and manga reader for the comics you already have. Import CBZ, CBR, CB7, ZIP, RAR, 7Z and PDF files from your phone, and Inkspread puts them on a shelf with covers, groups issues into series and remembers where you stopped. Read page by page, as two-page spreads, or as one long webtoon scroll, left to right or right to left for manga. Every feature is free: no subscription, no account and no cloud sign-up. One small banner keeps it that way.
+
+EVERY COMIC FILE YOU HAVE
+• CBZ, CBR, CB7, ZIP, RAR, 7Z and PDF
+• Password-protected archives too: Inkspread asks for the password once
+• Open comics straight from your file manager or downloads
+• Pages are sorted the way you'd expect: page 2 before page 10
+
+READ THE WAY THE COMIC WAS MADE
+• Single pages, two-page spreads, or webtoon vertical scroll
+• Right-to-left mode for manga, with spreads in the right order
+• Pinch or double-tap to zoom into a panel
+• Tap the edges or swipe to turn; page thumbnails and a slider to jump anywhere
+
+A SHELF THAT KEEPS TRACK
+• Covers for every book, and issues grouped into series with their numbers
+• Continue reading from exactly where you left off
+• Filter by series, reading or unread
+• At the end of an issue, the next one in the series is one tap away
+• Rename books and mark them finished
+
+GOOD FOR
+• Comic books, graphic novels, manga, manhwa and webtoons
+• DRM-free comics from bundles, creators' stores and your own scans
+• Phones and tablets
+
+PRIVATE BY DESIGN
+• No account and no sign-up; we run no server
+• Your comics stay on your device
+
+A free CBZ reader, CBR reader and manga reader for Android.
+
+CATEGORY
+Comics
+
+CONTACT
+Website: https://anuragstpl.github.io/inkspread/
+Privacy policy: https://anuragstpl.github.io/inkspread/privacy/
