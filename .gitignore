@@ -31,3 +31,4 @@ demo/
 public/pdfjs/
 public/dev/
 scripts/smoke/store-samples/
+__pycache__/
