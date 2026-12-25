@@ -2,8 +2,8 @@
 # Store screenshots (1080x1920): a shelf of ten original comics in three series, the reader
 # in single, spread and webtoon modes, the series view and the password prompt.
 PKG=com.anuragstpl.inkspread
-source "$(dirname "$0")/head.sh"
-source "$(dirname "$0")/store-head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
+source "$(dirname "$0")/${STORE_HEAD:-store-head.sh}"
 pip install -q pillow >/dev/null 2>&1; python3 "$HERE/store_samples.py" >/dev/null
 store_setup
 W='const w=ms=>new Promise(r=>setTimeout(r,ms));'

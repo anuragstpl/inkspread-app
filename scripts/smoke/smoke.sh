@@ -2,12 +2,12 @@
 # Smoke test on an emulator: import two comics, a password-locked comic and a PDF, read
 # with taps and swipes in every mode, right to left, then the shelf, series and book menu.
 PKG=com.anuragstpl.inkspread
-source "$(dirname "$0")/head.sh"
+source "$(dirname "$0")/${SMOKE_HEAD:-head.sh}"
 shot 01-empty
 connect
 W='const w=ms=>new Promise(r=>setTimeout(r,ms));'
 js "JSON.stringify({banner: getComputedStyle(document.documentElement).getPropertyValue('--banner'), top: getComputedStyle(document.documentElement).getPropertyValue('--top'), empty: !document.getElementById('empty').hidden})"
-DIR=$(python3 "$HERE/cdp.py" "window.__TAURI_INTERNALS__.invoke('import_dir')" | tr -d '"')
+DIR=$(js "window.__TAURI_INTERNALS__.invoke('import_dir')" | tr -d '"')
 echo "import dir: $DIR"
 FILES=""
 for f in "$HERE"/samples/*; do
